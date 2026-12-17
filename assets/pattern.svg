@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="150" viewBox="0 0 150 150" fill="none">
+  <g stroke="#b08a3e" stroke-width="1" opacity="0.22">
+    <g transform="translate(75 75)">
+      <rect x="-28" y="-28" width="56" height="56"/>
+      <rect x="-28" y="-28" width="56" height="56" transform="rotate(45)"/>
+    </g>
+    <g transform="translate(0 0)">
+      <rect x="-28" y="-28" width="56" height="56"/>
+      <rect x="-28" y="-28" width="56" height="56" transform="rotate(45)"/>
+    </g>
+    <g transform="translate(150 0)">
+      <rect x="-28" y="-28" width="56" height="56"/>
+      <rect x="-28" y="-28" width="56" height="56" transform="rotate(45)"/>
+    </g>
+    <g transform="translate(0 150)">
+      <rect x="-28" y="-28" width="56" height="56"/>
+      <rect x="-28" y="-28" width="56" height="56" transform="rotate(45)"/>
+    </g>
+    <g transform="translate(150 150)">
+      <rect x="-28" y="-28" width="56" height="56"/>
+      <rect x="-28" y="-28" width="56" height="56" transform="rotate(45)"/>
+    </g>
+  </g>
+</svg>

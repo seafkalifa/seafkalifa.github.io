@@ -175,9 +175,11 @@ ul{margin:0}
 .post-source{margin-top:2.4rem;padding-top:1.1rem;border-top:1px solid var(--line);font-family:var(--font-ui);font-size:.68rem;color:var(--ink-2)}
 .post-source a{color:var(--green);border-bottom:1px solid var(--gold)}
 .article-grid-one{grid-template-columns:1fr}
-.article-grid-one .article{padding:1.8rem;position:relative;overflow:hidden}
-.article-grid-one .article::before{content:"";position:absolute;inset-block:0;inset-inline-end:0;width:260px;background-image:url("assets/pattern.svg");background-size:130px 130px;opacity:.55;border-inline-start:1px solid var(--line);pointer-events:none}
-.article-grid-one .article::after{content:"";position:absolute;inset-block:0;inset-inline-end:0;width:260px;background:linear-gradient(to left,rgba(255,253,249,0),rgba(255,253,249,.85));pointer-events:none}
+.article-grid-one .article{padding:0;position:relative;overflow:hidden}
+.article-feature{display:grid;grid-template-columns:1fr 300px;align-items:stretch}
+.article-feature .article-copy{padding:1.8rem;display:flex;flex-direction:column;justify-content:center}
+.article-feature .article-thumb{position:relative;overflow:hidden;border-inline-start:1px solid var(--line);background:var(--paper)}
+.article-feature .article-thumb img{display:block;width:100%;height:100%;min-height:240px;object-fit:cover;object-position:50% 30%}
 .article-grid-one .article>*{position:relative;z-index:1}
 .article-grid-one .article h3{font-size:clamp(1.2rem,2.6vw,1.5rem);max-width:40ch}
 .article-grid-one .article p:not(.date){max-width:62ch}
@@ -220,7 +222,10 @@ ul{margin:0}
 }
 @media (max-width:620px){
   body{font-size:1.04rem}
-  .article-grid-one .article::before,.article-grid-one .article::after{width:110px}
+  .article-feature{grid-template-columns:1fr}
+  .article-feature .article-thumb{order:-1;border-inline-start:0;border-bottom:1px solid var(--line)}
+  .article-feature .article-thumb img{min-height:0;height:190px}
+  .article-feature .article-copy{padding:1.35rem}
   .post-body p{font-size:1.06rem;line-height:2.1}
   .lesson-card{margin-top:-3rem;padding:1.2rem}
   .book-card{grid-template-columns:1fr;gap:1.2rem}

@@ -134,12 +134,8 @@ ul{margin:0}
 
 /* ---------- book ---------- */
 .book-card{display:grid;grid-template-columns:190px 1fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:center;background:var(--paper);border:1px solid var(--line);padding:clamp(1.1rem,3vw,1.6rem);margin-bottom:2.2rem;scroll-margin-top:90px}
-.book-cover{aspect-ratio:3/4;background:linear-gradient(160deg,#1d4a3d,#122f27);color:#f0ead9;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.65rem;padding:1.1rem;text-align:center;box-shadow:inset 0 0 0 5px rgba(216,194,144,.22),inset 0 0 0 6px rgba(216,194,144,.45)}
-.book-cover-top{font-family:var(--font-ui);font-size:.55rem;color:var(--gold-2);letter-spacing:.05em}
-.book-cover-title{font-size:1.42rem;font-weight:700;line-height:1.35}
-.book-cover-sub{font-family:var(--font-body);font-size:.76rem;color:#d8c290;line-height:1.6}
-.book-cover-rule{width:34px;height:1px;background:var(--gold)}
-.book-cover-bottom{font-family:var(--font-ui);font-size:.55rem;color:#c4bdab;line-height:1.7}
+.book-cover{aspect-ratio:3/4;overflow:hidden;border:1px solid var(--line);box-shadow:0 10px 26px rgba(20,53,44,.16);background:var(--paper)}
+.book-cover img{display:block;width:100%;height:100%;object-fit:cover}
 .book-body h3{font-size:1.45rem;margin-top:.3rem}
 .book-body p{margin-top:.5rem;color:var(--ink-2);font-size:.98rem;max-width:54ch}
 .book-actions{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin-top:1.1rem}

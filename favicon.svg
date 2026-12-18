@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="موقع الشيخ محمد علي أبو حذيفة">
+  <rect width="64" height="64" rx="10" fill="#14352c"/>
+  <g fill="none" stroke="#d8c290" stroke-width="2.1" stroke-linejoin="round">
+    <rect x="16" y="16" width="32" height="32"/>
+    <rect x="16" y="16" width="32" height="32" transform="rotate(45 32 32)"/>
+  </g>
+  <circle cx="32" cy="32" r="3.6" fill="#b08a3e"/>
+</svg>

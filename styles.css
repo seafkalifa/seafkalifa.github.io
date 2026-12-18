@@ -40,7 +40,7 @@ ul{margin:0}
 
 /* ---------- buttons ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;font-family:var(--font-ui);font-size:.85rem;line-height:1;padding:.85rem 1.5rem;border:1px solid transparent;border-radius:2px;transition:background .2s,color .2s,border-color .2s;cursor:pointer}
-.btn-sm{padding:.62rem 1.05rem;font-size:.76rem}
+.btn-sm{padding:.72rem 1.05rem;font-size:.76rem}
 .btn-gold{background:var(--gold);color:#241a06;border-color:var(--gold)}
 .btn-gold:hover{background:#c39a4a;border-color:#c39a4a}
 .btn-outline{border-color:rgba(240,234,217,.38);color:#f0ead9}
@@ -130,7 +130,7 @@ ul{margin:0}
 .article .date{font-family:var(--font-ui);font-size:.64rem;color:var(--ink-2)}
 .article h3{font-size:1.14rem;line-height:1.55}
 .article p:not(.date){color:var(--ink-2);font-size:.94rem;line-height:1.85}
-.article .more{font-family:var(--font-ui);font-size:.71rem;color:var(--green);border-bottom:1px solid var(--gold);align-self:flex-start;padding-bottom:2px;margin-top:auto;padding-top:.5rem}
+.article .more{font-family:var(--font-ui);font-size:.71rem;color:var(--green);border-bottom:1px solid var(--gold);align-self:flex-start;padding-block:.62rem .35rem;margin-top:auto}
 
 /* ---------- book ---------- */
 .book-card{display:grid;grid-template-columns:190px 1fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:center;background:var(--paper);border:1px solid var(--line);padding:clamp(1.1rem,3vw,1.6rem);margin-bottom:2.2rem;scroll-margin-top:90px}
@@ -191,7 +191,7 @@ ul{margin:0}
 .contact-list{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
 .contact-list li{display:grid;grid-template-columns:5.4rem 1fr;gap:.7rem;align-items:baseline;padding-block:.8rem;border-bottom:1px solid var(--line);font-size:.98rem}
 .contact-list .v{font-size:.98rem}
-.contact-list a.v{border-bottom:1px dashed rgba(176,138,62,.6)}
+.contact-list a.v{border-bottom:1px dashed rgba(176,138,62,.6);display:inline-block;padding-block:.42rem;margin-block:-.42rem}
 .contact-list .k{font-family:var(--font-ui);font-size:.66rem;color:var(--ink-2)}
 
 /* ---------- footer ---------- */

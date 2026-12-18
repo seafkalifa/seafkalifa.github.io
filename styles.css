@@ -244,6 +244,8 @@ a,button,.btn,.social,.nav a,.article,.lib-item,.course,.book-cover,.article-thu
 .ph{display:inline-block;border-bottom:1px dashed rgba(176,138,62,.75);padding-bottom:1px}
 
 /* ---------- responsive ---------- */
+@media (min-width:621px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1000px){.cards{grid-template-columns:repeat(4,1fr)}}
 @media (max-width:980px){
   .lesson-card{grid-template-columns:1fr;gap:1.1rem}
   .lesson-facts{border-inline-start:0;padding-inline-start:0;border-top:1px solid var(--line);padding-top:1rem}

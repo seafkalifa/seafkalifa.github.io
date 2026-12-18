@@ -134,7 +134,7 @@ ul{margin:0}
 
 /* ---------- book ---------- */
 .book-card{display:grid;grid-template-columns:190px 1fr;gap:clamp(1.2rem,3vw,2.2rem);align-items:center;background:var(--paper);border:1px solid var(--line);padding:clamp(1.1rem,3vw,1.6rem);margin-bottom:2.2rem;scroll-margin-top:90px}
-.book-cover{aspect-ratio:3/4;overflow:hidden;border:1px solid var(--line);box-shadow:0 10px 26px rgba(20,53,44,.16);background:var(--paper)}
+.book-cover{aspect-ratio:652/954;overflow:hidden;border:1px solid var(--line);box-shadow:0 10px 26px rgba(20,53,44,.16);background:var(--paper)}
 .book-cover img{display:block;width:100%;height:100%;object-fit:cover}
 .book-body h3{font-size:1.45rem;margin-top:.3rem}
 .book-body p{margin-top:.5rem;color:var(--ink-2);font-size:.98rem;max-width:54ch}
